@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>
+  <defs>
+    <linearGradient id='grad17' gradientTransform='rotate(244.8)'>
+      <stop offset='0%' stop-color='rgb(171,71,188)' stop-opacity='0.95'/>
+      <stop offset='100%' stop-color='rgb(241,69,108)' stop-opacity='0.85'/>
+    </linearGradient>
+  </defs>
+  <rect width='600' height='600' fill='url(#grad17)'/>
+  <circle cx='245.7' cy='274.5' r='90' fill='rgba(255,255,255,0.12)'/>
+  <circle cx='418.4' cy='319.5' r='60' fill='rgba(255,255,255,0.18)'/>
+  <text x='50%' y='88%' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='42' fill='rgba(255,255,255,0.85)' letter-spacing='6'>Camilo</text>
+</svg>
