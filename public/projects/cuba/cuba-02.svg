@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 600'>
+  <defs>
+    <linearGradient id='grad-cuba-2' gradientTransform='rotate(120.0)'>
+      <stop offset='0%' stop-color='#5ee7df' stop-opacity='0.95'/>
+      <stop offset='100%' stop-color='#b490ca' stop-opacity='0.85'/>
+    </linearGradient>
+  </defs>
+  <rect width='900' height='600' rx='48' ry='48' fill='url(#grad-cuba-2)'/>
+  <g fill='rgba(0,0,0,0.18)'>
+    <circle cx='300' cy='160' r='90' />
+    <circle cx='600' cy='420' r='86' />
+  </g>
+  <text x='50%' y='85%' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='56' fill='rgba(255,255,255,0.85)' letter-spacing='8'>Caribe 2</text>
+</svg>

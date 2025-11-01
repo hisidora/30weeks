@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 600'>
+  <defs>
+    <linearGradient id='grad-chile-5' gradientTransform='rotate(300.0)'>
+      <stop offset='0%' stop-color='#6a82fb' stop-opacity='0.95'/>
+      <stop offset='100%' stop-color='#fc5c7d' stop-opacity='0.85'/>
+    </linearGradient>
+  </defs>
+  <rect width='900' height='600' rx='48' ry='48' fill='url(#grad-chile-5)'/>
+  <g fill='rgba(0,0,0,0.18)'>
+    <circle cx='480' cy='160' r='105' />
+    <circle cx='480' cy='420' r='110' />
+  </g>
+  <text x='50%' y='85%' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='56' fill='rgba(255,255,255,0.85)' letter-spacing='8'>Cordillera 5</text>
+</svg>
